@@ -62,7 +62,7 @@ class Post implements ResolverInterface
     /**
      * @inheritdoc
      */
-    public function resolve(Field $field, $context, ResolveInfo $info, array $value = null, array $args = null)
+    public function resolve(Field $field, $context, ResolveInfo $info, ?array $value = null, ?array $args = null)
     {
         $post           = $value['model'];
         $postCollection = $post->getRelatedPostsCollection();
