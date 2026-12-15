@@ -10,3 +10,5 @@
 "tagName value is not null","tagName value is not null"
 "topicId value is not null","topicId value is not null"
 "postId value is not Null.","postId value is not Null."
+"Please enter the year you want to search.","Please enter the year you want to search."
+"The monthly value must be greater than 0 and equals or less than 12.","The monthly value must be greater than 0 and equals or less than 12."
